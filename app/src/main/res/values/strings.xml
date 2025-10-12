@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="hint_masaVug">Донецьке газове вугілля марки ГР (т) :</string>
+    <string name="hint_masaMaz">Високосірчастий мазут марки 40 (т) :</string>
+    <string name="hint_masaGas">Природний газ із газопроводу Уренгой-Ужгород (м3) :</string>
+    <string name="btn_res">Розрахувати</string>
+    <string name="text_res">Результат:</string>
+    <string name="text_back">Назад</string>
+    <string name="text_first">Оберіть калькулятор:</string>
+    <string name="text_calc1">Калькулятор для розрахунку валових викидів шкідливих речовин у  вигляді суспендованих твердих частинок</string>
+</resources>

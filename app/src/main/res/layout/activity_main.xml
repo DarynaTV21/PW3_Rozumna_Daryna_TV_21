@@ -10,11 +10,11 @@
     android:background="@drawable/bg_app">
 
     <EditText
-        android:id="@+id/et_masaVug"
+        android:id="@+id/pc"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:hint="@string/hint_masaVug"
+        android:hint="@string/hint_pc"
         android:textColor="#FFFFFF"
         android:textColorHint="#E0E0E0"
         android:background="@drawable/edittext_bg"
@@ -22,11 +22,11 @@
         android:importantForAutofill="no" />
 
     <EditText
-        android:id="@+id/et_masaMaz"
+        android:id="@+id/sigma1"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:hint="@string/hint_masaMaz"
+        android:hint="@string/hint_sigma1"
         android:textColor="#FFFFFF"
         android:textColorHint="#E0E0E0"
         android:background="@drawable/edittext_bg"
@@ -34,11 +34,23 @@
         android:importantForAutofill="no" />
 
     <EditText
-        android:id="@+id/et_masaGas"
+        android:id="@+id/sigma2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="24dp"
-        android:hint="@string/hint_masaGas"
+        android:hint="@string/hint_sigma2"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#E0E0E0"
+        android:background="@drawable/edittext_bg"
+        android:inputType="numberDecimal"
+        android:importantForAutofill="no" />
+
+    <EditText
+        android:id="@+id/vartist"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:hint="@string/hint_vartist"
         android:textColor="#FFFFFF"
         android:textColorHint="#E0E0E0"
         android:background="@drawable/edittext_bg"

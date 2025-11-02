@@ -1,4 +1,4 @@
-package com.example.prac_work_2.ui.theme
+package com.example.prac_work_3.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

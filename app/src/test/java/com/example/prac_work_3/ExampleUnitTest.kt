@@ -1,4 +1,4 @@
-package com.example.prac_work_2
+package com.example.prac_work_3
 
 import org.junit.Test
 
